@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Krunal Kaware: developer portfolio
 
 React + Vite, Tailwind CSS v4, Framer Motion and Lucide icons.
@@ -34,3 +35,17 @@ and rebuild. Without it, submitting opens the visitor's email app with the messa
 
 Push the folder to GitHub, import the repository in Vercel and keep the detected Vite settings.
 Add `VITE_FORM_ENDPOINT` under the project's environment variables if you use one.
+=======
+assignments/
+├── assignment_3-_forms/
+│   ├── basic/
+│   ├── intermediate/
+│   └── advanced/
+│
+├── assignment_4_html5/
+│   ├── basic/
+│   ├── intermediate/
+│   └── advanced/
+│
+└── README.md
+>>>>>>> d880d45dbf7f8858e70da51e37c0e69abb417243
